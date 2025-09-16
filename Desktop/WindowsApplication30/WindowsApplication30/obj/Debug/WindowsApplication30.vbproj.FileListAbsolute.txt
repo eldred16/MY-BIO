@@ -1,0 +1,16 @@
+C:\Users\ELDRED\Documents\Visual Studio 2012\Projects\WindowsApplication30\WindowsApplication30\bin\Debug\WindowsApplication30.exe.config
+C:\Users\ELDRED\Documents\Visual Studio 2012\Projects\WindowsApplication30\WindowsApplication30\bin\Debug\WindowsApplication30.exe
+C:\Users\ELDRED\Documents\Visual Studio 2012\Projects\WindowsApplication30\WindowsApplication30\bin\Debug\WindowsApplication30.pdb
+C:\Users\ELDRED\Documents\Visual Studio 2012\Projects\WindowsApplication30\WindowsApplication30\bin\Debug\WindowsApplication30.xml
+C:\Users\ELDRED\Documents\Visual Studio 2012\Projects\WindowsApplication30\WindowsApplication30\obj\Debug\WindowsApplication1.Form1.resources
+C:\Users\ELDRED\Documents\Visual Studio 2012\Projects\WindowsApplication30\WindowsApplication30\obj\Debug\WindowsApplication1.Resources.resources
+C:\Users\ELDRED\Documents\Visual Studio 2012\Projects\WindowsApplication30\WindowsApplication30\obj\Debug\WindowsApplication30.vbproj.GenerateResource.Cache
+C:\Users\ELDRED\Documents\Visual Studio 2012\Projects\WindowsApplication30\WindowsApplication30\obj\Debug\WindowsApplication30.exe
+C:\Users\ELDRED\Documents\Visual Studio 2012\Projects\WindowsApplication30\WindowsApplication30\obj\Debug\WindowsApplication30.xml
+C:\Users\ELDRED\Documents\Visual Studio 2012\Projects\WindowsApplication30\WindowsApplication30\obj\Debug\WindowsApplication30.pdb
+C:\Users\ELDRED\Documents\Visual Studio 2012\Projects\WindowsApplication30\WindowsApplication30\obj\Debug\WindowsApplication1.Delete_Form.resources
+C:\Users\ELDRED\Documents\Visual Studio 2012\Projects\WindowsApplication30\WindowsApplication30\obj\Debug\WindowsApplication1.Form2.resources
+C:\Users\ELDRED\Documents\Visual Studio 2012\Projects\WindowsApplication30\WindowsApplication30\obj\Debug\WindowsApplication1.Addmovies.resources
+C:\Users\ELDRED\Documents\Visual Studio 2012\Projects\WindowsApplication30\WindowsApplication30\obj\Debug\WindowsApplication1.viewform.resources
+C:\Users\ELDRED\Documents\Visual Studio 2012\Projects\WindowsApplication30\WindowsApplication30\obj\Debug\Interop.WMPLib.dll
+C:\Users\ELDRED\Documents\Visual Studio 2012\Projects\WindowsApplication30\WindowsApplication30\obj\Debug\WindowsApplication30.vbproj.ResolveComReference.cache
